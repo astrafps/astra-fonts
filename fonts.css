@@ -38,13 +38,128 @@
   font-display: swap;
 }
 
+/* ==================================================
+   الوضع الافتراضي:
+   إيقاف الأحرف المرسلة في جميع أجزاء المتجر
+   ================================================== */
+
 html,
 body,
-body *,
-button,
-input,
-textarea,
-select {
+body * {
+  font-feature-settings: normal !important;
+  -webkit-font-feature-settings: normal !important;
+}
+
+
+/* ==================================================
+   1) قسم المزايا:
+   العناوين والأوصاف كاملة بأحرف مرسلة
+   ================================================== */
+
+.angel-features,
+.angel-features * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   2) قسم المنتج المميز:
+   كامل القسم بأحرف مرسلة
+   ================================================== */
+
+.s-block--special-product,
+.s-block--special-product * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   3) الأسئلة الشائعة:
+   السؤال فقط بأحرف مرسلة
+   ================================================== */
+
+.s-block--faqs .faqs-list__item > label,
+.s-block--faqs .faqs-list__item > label * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* إجابات الأسئلة الشائعة بدون أحرف مرسلة */
+
+.s-block--faqs .faq-answer,
+.s-block--faqs .faq-answer * {
+  font-feature-settings: normal !important;
+  -webkit-font-feature-settings: normal !important;
+}
+
+
+/* ==================================================
+   4) الفوتر:
+   كامل الفوتر بأحرف مرسلة
+   ================================================== */
+
+.store-footer,
+.store-footer * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   5) وصف المنتج:
+   الفقرات العادية بدون أحرف مرسلة
+   ================================================== */
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) p,
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) p * {
+  font-feature-settings: normal !important;
+  -webkit-font-feature-settings: normal !important;
+}
+
+
+/* ==================================================
+   وصف المنتج:
+   الهيدرز فقط بأحرف مرسلة
+   ================================================== */
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) :is(h1, h2, h3, h4, h5, h6),
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) :is(h1, h2, h3, h4, h5, h6) * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   وصف المنتج:
+   الكلام المكتوب Bold داخل الفقرات بأحرف مرسلة
+   ================================================== */
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) p :is(strong, b),
+
+:is(
+  .product__description,
+  [data-testid="store-product-description"]
+) p :is(strong, b) * {
   font-feature-settings: "salt" 1 !important;
   -webkit-font-feature-settings: "salt" 1 !important;
 }
