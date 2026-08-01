@@ -37,3 +37,13 @@
   font-weight: 900;
   font-display: swap;
 }
+
+html,
+body,
+button,
+input,
+textarea,
+select {
+  font-feature-settings: "salt" 1;
+  -webkit-font-feature-settings: "salt" 1;
+}
