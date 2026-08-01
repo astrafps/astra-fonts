@@ -163,3 +163,70 @@ body * {
   font-feature-settings: "salt" 1 !important;
   -webkit-font-feature-settings: "salt" 1 !important;
 }
+
+/* ==================================================
+   صفحة المنتج:
+   كل عناصر الصفحة تستخدم الأحرف المرسلة
+   ================================================== */
+
+body.product-single,
+body.product-single * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   وصف المنتج:
+   الفقرات والنصوص الموجودة داخلها بدون أحرف مرسلة
+   ================================================== */
+
+body.product-single .product__description p,
+body.product-single .product__description p * {
+  font-feature-settings: normal !important;
+  -webkit-font-feature-settings: normal !important;
+}
+
+
+/* ==================================================
+   وصف المنتج:
+   العناوين تبقى بأحرف مرسلة
+   ================================================== */
+
+body.product-single .product__description :is(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6
+),
+body.product-single .product__description :is(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6
+) * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   وصف المنتج:
+   أي كلام Bold يبقى بأحرف مرسلة
+   ================================================== */
+
+body.product-single .product__description :is(
+  strong,
+  b
+),
+body.product-single .product__description :is(
+  strong,
+  b
+) * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
