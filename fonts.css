@@ -40,10 +40,11 @@
 
 html,
 body,
+body *,
 button,
 input,
 textarea,
 select {
-  font-feature-settings: "salt" 1;
-  -webkit-font-feature-settings: "salt" 1;
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
 }
