@@ -230,3 +230,46 @@ body.product-single .product__description :is(
   font-feature-settings: "salt" 1 !important;
   -webkit-font-feature-settings: "salt" 1 !important;
 }
+
+/* ==================================================
+   العملة في الهيدر
+   ================================================== */
+
+.header-buttons .currency,
+.header-buttons .currency * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   عناوين الأقسام مثل "خدمات اخرى"
+   ================================================== */
+
+.s-block__title h2.da-cp,
+.s-block__title h2.da-cp * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   عنوان بطاقة المنتج
+   ================================================== */
+
+.s-product-card-content-title,
+.s-product-card-content-title * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
+
+
+/* ==================================================
+   زر "أضف للسلة" داخل بطاقات المنتجات
+   ================================================== */
+
+.s-product-card-content .s-button-text,
+.s-product-card-content .s-button-text * {
+  font-feature-settings: "salt" 1 !important;
+  -webkit-font-feature-settings: "salt" 1 !important;
+}
