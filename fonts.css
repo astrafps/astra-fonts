@@ -273,3 +273,58 @@ body.product-single .product__description :is(
   font-feature-settings: "salt" 1 !important;
   -webkit-font-feature-settings: "salt" 1 !important;
 }
+
+/* =========================================
+   MALAK - SPECIAL PRODUCT CENTERING
+   ========================================= */
+
+.center-special-product .p_image + div {
+  align-items: center;
+  text-align: center;
+}
+
+/* Product title + subtitle */
+.center-special-product .p_image + div > h2,
+.center-special-product .p_image + div > p {
+  width: 100%;
+  text-align: center !important;
+}
+
+/* Price */
+.center-special-product .special-price {
+  justify-content: center;
+  width: 100%;
+}
+
+/* Countdown */
+.center-special-product .special-product-countdown {
+  align-items: center;
+  width: 100%;
+}
+
+.center-special-product .sale-end {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Feature tabs */
+.center-special-product .tabs__special {
+  justify-content: center;
+}
+
+/* Feature text */
+.center-special-product .tabs-wrapper__special,
+.center-special-product .tabs-wrapper__special p {
+  text-align: center !important;
+}
+
+/* Malak explicitly uses text-justify here, so override it */
+.center-special-product .tabs-wrapper__special .text-justify {
+  text-align: center !important;
+}
+
+/* Details button */
+.center-special-product .special-products-btn {
+  justify-content: center;
+  width: 100%;
+}
