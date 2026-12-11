@@ -328,3 +328,15 @@ body.product-single .product__description :is(
   justify-content: center;
   width: 100%;
 }
+
+/* ==================================================
+   MALAK - AD PANEL: Disable SALT on all pages
+   ================================================== */
+
+body .angel-ad__slider,
+body .angel-ad__slider *,
+body.product-single .angel-ad__slider,
+body.product-single .angel-ad__slider * {
+  font-feature-settings: "salt" 0 !important;
+  -webkit-font-feature-settings: "salt" 0 !important;
+}
