@@ -350,3 +350,52 @@ body.index .center-special-product[component-id="1775960338"] .p_image img {
   object-fit: contain !important;
   object-position: center !important;
 }
+
+/* =========================================
+   MALAK - ASTRA FLUX HERO PRICE CORRECTION
+   ========================================= */
+
+body.index [component-id="1775960338"]
+:is(.special-price-current, .special-price-before) {
+  font-size: 0 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Current price */
+body.index [component-id="1775960338"]
+.special-price-current::before {
+  content: "179.99";
+}
+
+/* Original price */
+body.index [component-id="1775960338"]
+.special-price-before::before {
+  content: "219.99";
+}
+
+/* Restore price and Saudi Riyal symbol sizing */
+body.index [component-id="1775960338"]
+.special-price :is(.special-price-current, .special-price-before)::before,
+body.index [component-id="1775960338"]
+.special-price .sicon-sar {
+  font-size: 1.125rem !important;
+}
+
+/* Original price strikethrough */
+body.index [component-id="1775960338"]
+.special-price-before {
+  position: relative;
+  text-decoration: none !important;
+}
+
+body.index [component-id="1775960338"]
+.special-price-before::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 1px;
+  background: currentColor;
+}
