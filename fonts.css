@@ -340,3 +340,13 @@ body.product-single .angel-ad__slider * {
   font-feature-settings: "salt" 0 !important;
   -webkit-font-feature-settings: "salt" 0 !important;
 }
+
+/* =========================================
+   MALAK - ASTRA FLUX HERO IMAGE FIX
+   Preserve image proportions on all devices
+   ========================================= */
+
+body.index .center-special-product[component-id="1775960338"] .p_image img {
+  object-fit: contain !important;
+  object-position: center !important;
+}
